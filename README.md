@@ -10,6 +10,7 @@ AI와 함께 만드는 도트 스타일 RPG 게임입니다.
 
 정면 / 왼쪽 / 오른쪽 / 뒷모습 (32x32)
 
+<img src="assets/characters/knight_walk_preview.gif" width="768">
 ## 진행 상황
 
 - [x] 전사 캐릭터 도트 제작
